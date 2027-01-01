@@ -1,5 +1,7 @@
 # Prism · Retail business intelligence
 
+**[Explore the live dashboard →](https://prism-bi-risan.onrender.com/)** · No sign-in required
+
 [![Dashboard checks](https://github.com/CodeCraftRisan/Prism-BI-Dashboard/actions/workflows/check.yml/badge.svg)](https://github.com/CodeCraftRisan/Prism-BI-Dashboard/actions/workflows/check.yml)
 
 **Did sales growth translate into higher margins?** Explore 3,589 simulated orders across six districts in Bangladesh. Compare 2026 with the same months of 2025 and follow a change in the dashboard down to individual transactions.
